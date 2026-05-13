@@ -48,6 +48,14 @@ function Home() {
           <Categorycard />
           <Categorycard />
           <Categorycard />
+          <Categorycard />
+          <Categorycard />
+          <Categorycard />
+          <Categorycard />
+          <Categorycard />
+          <Categorycard />
+          <Categorycard />
+          <Categorycard />
         </div>
 
       </div>
